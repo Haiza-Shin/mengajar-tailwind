@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Website Personal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-900 text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-slate-900/80 backdrop-blur border-b border-slate-700 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-lg font-bold tracking-wide">Portofolio</h1>
+      
+      <nav class="space-x-8">
+        <a href="#" class="relative group">
+          Beranda
+          <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+        </a>
+        <a href="#tentang" class="relative group">
+          Tentang
+          <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+        </a>
+        <a href="#kontak" class="relative group">
+          Kontak
+          <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="h-screen flex items-center justify-center text-center px-4 bg-gradient-to-b from-slate-900 to-slate-800">
+    <div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+        Halo, saya <span class="text-blue-400">Nama Kamu</span>
+      </h2>
+      <p class="text-gray-300 text-lg">
+        Frontend Developer & UI/UX Designer
+      </p>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="py-20 scroll-mt-20">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h3 class="text-2xl font-bold mb-4">Tentang Saya</h3>
+      <p class="text-gray-300 leading-relaxed">
+        Saya adalah seorang frontend developer yang fokus pada pembuatan tampilan website yang modern, responsif, dan mudah digunakan. Saya juga memiliki minat dalam desain UI/UX untuk menciptakan pengalaman pengguna yang lebih baik.
+      </p>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section class="py-20 bg-slate-800/40">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-2xl font-bold text-center mb-12">Project</h3>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-blue-400 transition duration-300">
+          <h4 class="font-bold mb-2 text-lg">Website Toko Online</h4>
+          <p class="text-sm text-gray-400">
+            Tampilan e-commerce sederhana dengan desain modern dan responsif.
+          </p>
+        </div>
+
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-blue-400 transition duration-300">
+          <h4 class="font-bold mb-2 text-lg">Website Portofolio</h4>
+          <p class="text-sm text-gray-400">
+            Website personal untuk menampilkan karya dan kemampuan.
+          </p>
+        </div>
+
+        <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-blue-400 transition duration-300">
+          <h4 class="font-bold mb-2 text-lg">Dashboard Admin</h4>
+          <p class="text-sm text-gray-400">
+            Tampilan dashboard sederhana untuk manajemen data.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-20 scroll-mt-20">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h3 class="text-2xl font-bold mb-4">Kontak</h3>
+      <p class="text-gray-300">
+        Silakan hubungi saya untuk kerja sama atau sekadar bertanya.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-sm text-gray-400 border-t border-slate-700">
+    © 2026 Nama Kamu
+  </footer>
+
+</body>
+</html>
